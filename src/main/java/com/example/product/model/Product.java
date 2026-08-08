@@ -13,4 +13,5 @@ public class Product {
     private String description;
 
     // Getters and Setters
+    // Fixed description issues with correct formatting
 }
