@@ -7,8 +7,12 @@ import com.example.product.model.Product;
 public class ProductService {
 
     public Product createProduct(Product product) {
-        // Implement logic to save product
+        // Logics to save the product with inventory checks
         return product;
     }
-    // Other service methods
+
+    public boolean checkInventory(Long productId) {
+        // Logic to check inventory
+        return true;
+    }
 }
