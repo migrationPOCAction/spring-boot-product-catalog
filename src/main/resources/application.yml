@@ -1,0 +1,3 @@
+# Updated application properties
+server:
+  port: 8082
