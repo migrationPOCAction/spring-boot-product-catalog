@@ -1,0 +1,4 @@
+tag: v1.0.0
+Tag: feature/add-inventory-check
+Tag: bugfix/fix-product-description
+Tag: refactor/product-service
